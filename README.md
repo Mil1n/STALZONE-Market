@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.6.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
+  <a href="releases/1.0.0-rc.7.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
   <img alt="Приватное распространение" src="https://img.shields.io/badge/ACCESS-PRIVATE-24292f?style=for-the-badge">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-TypeScript-149ECA?style=for-the-badge&amp;logo=react&amp;logoColor=white">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.6.md"><strong>Последние новости</strong></a> ·
+  <a href="releases/1.0.0-rc.7.md"><strong>Последние новости</strong></a> ·
   <a href="#интерфейс">Интерфейс</a> ·
   <a href="#возможности">Возможности</a> ·
   <a href="#история-обновлений">История обновлений</a> ·
@@ -31,7 +31,7 @@
 
 ## RC7 · STALZONE Market — единое название
 
-**RC7 (`1.0.0-rc.7`) готовится.** [Новости обновления](releases/1.0.0-rc.7.md) · Новое имя установщика, portable и приложения. Старые выпуски и рабочие данные сохраняются. RC6 доступна до окончания проверки RC7.
+**RC7 (`1.0.0-rc.7`) выпущена 31 декабря 2026 года.** [Новости обновления](releases/1.0.0-rc.7.md) · Единое имя установщика, portable и приложения. Проверки Windows, Defender, перехода со старого названия, сохранения профиля и контрольных сумм SHA-256 прошли. Прежние выпуски сохранены.
 
 ## RC6 · MARKET QUALITY & STABILITY
 
@@ -95,7 +95,7 @@
 
 | Направление | Статус |
 | --- | --- |
-| **Последнее обновление** | [RC6 · Market Quality & Stability](releases/1.0.0-rc.6.md) |
+| **Последнее обновление** | [RC7 · Unified Brand](releases/1.0.0-rc.7.md) |
 | **Разработка** | Путь к стабильной версии 1.0.0 |
 | **Приложение** | Локальный терминал для Windows; серверный вариант для Linux |
 | **Распространение** | Приватные сборки владельца, без отдельных ключей активации |
@@ -103,7 +103,7 @@
 
 ## PROFESSIONAL · путь к 1.0
 
-**Release Candidate 6: `1.0.0-rc.6`** · [Подробнее о последнем обновлении](releases/1.0.0-rc.6.md). Приватная Windows-сборка запускается без отдельных ключей активации. Профиль, история рынка и функции RC3 сохранены; эксперимент RC4 с активацией не выпущен.
+**Release Candidate 7: `1.0.0-rc.7`** · [Подробнее о последнем обновлении](releases/1.0.0-rc.7.md). Приватная Windows-сборка запускается без отдельных ключей активации. Профиль, история рынка и функции RC6 сохранены.
 
 <p align="center"><img src="docs/screens/professional/terminal.webp" width="100%" alt="PROFESSIONAL — торговый терминал и вход в новые аналитические разделы"></p>
 
@@ -293,6 +293,11 @@ flowchart LR
 Сервис работает локально и хранит историю в PostgreSQL. Внешние ключи принадлежат серверу, а не фронтенду.
 
 ## История обновлений
+
+### 1.0.0-rc.7 — Unified Brand
+
+- Единое название STALZONE Market, переход с прежнего имени с сохранением профиля и существующего автозапуска.
+- Исправлена гонка при чтении статуса резервной копии. Проверены Windows Setup, portable, Defender и SHA-256. [Подробности](releases/1.0.0-rc.7.md).
 
 ### 1.0.0-rc.6 — Market Quality & Stability
 
