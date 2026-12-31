@@ -29,6 +29,32 @@
 
 ---
 
+## RC8 · TRADING INTELLIGENCE
+
+**RC8 (`1.0.0-rc.8`) готовится.** [Описание обновления](releases/1.0.0-rc.8.md). Семь направлений объединены в торговый центр. Предыдущая проверенная RC7 остаётся доступной до завершения Windows-проверки.
+
+<p align="center"><img src="docs/screens/trading-intelligence/desk.webp" width="100%" alt="TRADING INTELLIGENCE — единый торговый центр"></p>
+
+| Раздел | Возможности |
+| --- | --- |
+| **Smart Opportunities** | Подбор свежих точных вариантов, три сценария чистой прибыли, условный объём и сроки продажи. |
+| **Trading Radar** | Лента новых и изменённых наблюдаемых лотов, локальный watchlist, фильтры. |
+| **Конкуренция** | Глубина цен, очередь, сравнение цены ниже конкурентов и исторической медианы. |
+| **Smart Collector 2.0** | Первичный и полный API-обход, очередь, состояние ошибок, темп и осторожная оценка времени. |
+| **Strategy Simulation** | Исторические сценарии с капиталом, комиссией, ожиданием, расходами и проскальзыванием. |
+| **Самооценка прогнозов** | Проверочные окна, измерение ошибок и интервалов, сравнение с простым ориентиром. |
+| **Инвентарь · NPC и аукцион** | Вручную введённое количество и известная цена NPC, сравнение чистой выручки за точную партию. |
+
+<table>
+<tr><td width="50%"><img src="docs/screens/trading-intelligence/opportunities.webp" alt="Подбор сделок и сценарии"></td><td width="50%"><img src="docs/screens/trading-intelligence/radar.webp" alt="Живой торговый радар"></td></tr>
+<tr><td><img src="docs/screens/trading-intelligence/depth.webp" alt="Глубина наблюдаемых цен"></td><td><img src="docs/screens/trading-intelligence/competition.webp" alt="Сравнение сценариев продажи"></td></tr>
+<tr><td><img src="docs/screens/trading-intelligence/simulation.webp" alt="Симуляция капитала"></td><td><img src="docs/screens/trading-intelligence/accuracy.webp" alt="Самооценка модели"></td></tr>
+<tr><td><img src="docs/screens/trading-intelligence/collector.webp" alt="Контроль очереди сбора"></td><td><img src="docs/screens/trading-intelligence/inventory.webp" alt="Сценарии продажи из инвентаря"></td></tr>
+</table>
+<p align="center"><img src="docs/screens/trading-intelligence/desk-mobile.webp" width="31%" alt="Торговый центр на мобильном экране"></p>
+
+> Скриншоты реального интерфейса с синтетическими рыночными записями. 255 Python-тестов + 78 frontend-тестов + отдельный нагрузочный тест на 150 000 записей, desktop/mobile и проверка восстановления из резервной копии пройдены в изолированной среде. Без реальных сделок, данных аккаунта и запросов EXBO. Сборка Windows будет выпущена после отдельных проверок.
+
 ## RC7 · STALZONE Market — единое название
 
 **RC7 (`1.0.0-rc.7`) выпущена 31 декабря 2026 года.** [Новости обновления](releases/1.0.0-rc.7.md) · Единое имя установщика, portable и приложения. Проверки Windows, Defender, перехода со старого названия, сохранения профиля и контрольных сумм SHA-256 прошли. Прежние выпуски сохранены.
