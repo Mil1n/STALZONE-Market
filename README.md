@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.7.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
+  <a href="releases/1.0.0-rc.9.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
   <img alt="Приватное распространение" src="https://img.shields.io/badge/ACCESS-PRIVATE-24292f?style=for-the-badge">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-TypeScript-149ECA?style=for-the-badge&amp;logo=react&amp;logoColor=white">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.7.md"><strong>Последние новости</strong></a> ·
+  <a href="releases/1.0.0-rc.9.md"><strong>Последние новости</strong></a> ·
   <a href="#интерфейс">Интерфейс</a> ·
   <a href="#возможности">Возможности</a> ·
   <a href="#история-обновлений">История обновлений</a> ·
@@ -29,9 +29,18 @@
 
 ---
 
+## RC9 · HARDENING
+
+**RC9 (`1.0.0-rc.9`) готовится.** [Описание обновления](releases/1.0.0-rc.9.md). 377 успешных тестов, миллион синтетических продаж, 46 параллельных запросов, восстановление из резервной копии и настоящий браузер. Заключительная Windows-проверка ещё предстоит. RC7 остаётся выпущенной версией.
+
+<table><tr><td width="74%"><img src="docs/screens/hardening/opportunities.webp" alt="RC9: восстановленный интерфейс торговых возможностей"></td><td width="26%"><img src="docs/screens/hardening/opportunities-mobile.webp" alt="RC9 на мобильном экране"></td></tr></table>
+<p align="center"><img src="docs/screens/hardening/simulation-quality.webp" width="85%" alt="Проверка точности стратегии RC9"></p>
+
+Скриншоты настоящего интерфейса RC9 на синтетических тестовых данных. Рабочие данные владельца не использовались.
+
 ## RC8 · TRADING INTELLIGENCE
 
-**RC8 (`1.0.0-rc.8`) готовится.** [Описание обновления](releases/1.0.0-rc.8.md). Семь направлений объединены в торговый центр. Предыдущая проверенная RC7 остаётся доступной до завершения Windows-проверки.
+**RC8 (`1.0.0-rc.8`) оставлена внутренним кандидатом.** [Описание обновления](releases/1.0.0-rc.8.md). Все семь направлений сохранены в RC9 после дополнительных стресс-тестов.
 
 <p align="center"><img src="docs/screens/trading-intelligence/desk.webp" width="100%" alt="TRADING INTELLIGENCE — единый торговый центр"></p>
 
