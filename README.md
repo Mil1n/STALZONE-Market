@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.9.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
+  <a href="releases/1.0.0-rc.10.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
   <img alt="Приватное распространение" src="https://img.shields.io/badge/ACCESS-PRIVATE-24292f?style=for-the-badge">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-TypeScript-149ECA?style=for-the-badge&amp;logo=react&amp;logoColor=white">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.9.md"><strong>Последние новости</strong></a> ·
+  <a href="releases/1.0.0-rc.10.md"><strong>Последние новости</strong></a> ·
   <a href="#интерфейс">Интерфейс</a> ·
   <a href="#возможности">Возможности</a> ·
   <a href="#история-обновлений">История обновлений</a> ·
@@ -28,6 +28,12 @@
 </p>
 
 ---
+
+## RC10 · MARKET ANALYTICS — кандидат
+
+[Полное описание RC10](releases/1.0.0-rc.10.md). Новый аналитический выпуск: контроль покрытия Data Center, личный рейтинг предметов по записанным сделкам, проверка старых остатков, перенос локального профиля, карта активности по часам и дням недели и компактная пятёрка вариантов. **В RC10 нет автоматического управления реальными игровыми сделками.** Остальные исторические разделы ниже описывают предыдущие версии.
+
+Локальные проверки: 267 серверных и системных + 94 frontend-теста, две DOM-проверки. Реальные Chromium, Windows-установка и финальная публикация ожидают CI; RC9 остаётся последней выпущенной версией. Готовые установщики размещаются только в закрытом репозитории.
 
 ## RC9 · HARDENING
 
