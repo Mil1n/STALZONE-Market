@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.10.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
+  <a href="releases/1.0.0-rc.9.md"><img alt="Новости" src="https://img.shields.io/badge/DEV%20JOURNAL-ACTIVE-ff792f?style=for-the-badge"></a>
   <img alt="Приватное распространение" src="https://img.shields.io/badge/ACCESS-PRIVATE-24292f?style=for-the-badge">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-TypeScript-149ECA?style=for-the-badge&amp;logo=react&amp;logoColor=white">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="releases/1.0.0-rc.10.md"><strong>Последние новости</strong></a> ·
+  <a href="releases/1.0.0-rc.9.md"><strong>Последние новости</strong></a> ·
   <a href="#интерфейс">Интерфейс</a> ·
   <a href="#возможности">Возможности</a> ·
   <a href="#история-обновлений">История обновлений</a> ·
@@ -28,18 +28,6 @@
 </p>
 
 ---
-
-## RC10 · MARKET ANALYTICS
-
-[Полное описание RC10](releases/1.0.0-rc.10.md). Новый аналитический выпуск: контроль покрытия Data Center, личный рейтинг предметов по записанным сделкам, проверка старых остатков, перенос локального профиля, карта активности по часам и дням недели и компактная пятёрка вариантов. **В RC10 нет автоматического управления реальными игровыми сделками.** Остальные исторические разделы ниже описывают предыдущие версии.
-
-**RC10 (`1.0.0-rc.10`) выпущена 1 января 2027 года (МСК).** 365 тестов CI прошли (271 Python + 94 frontend), включая Chromium, сборку, установку и обновление на Windows, проверку Defender и SHA-256. Дополнительно локально проверено восстановление PostgreSQL из резервных копий. Готовые установщики размещаются только в закрытом репозитории. Предыдущий RC9 сохранён.
-
-### RC10 в браузере
-
-<table><tr><td width="74%"><img src="docs/screens/rc10/rc10-personal-ranking-1536.png" alt="Рейтинг предметов на компьютере"></td><td width="26%"><img src="docs/screens/rc10/rc10-personal-ranking-390.png" alt="Рейтинг предметов на смартфоне"></td></tr><tr><td><img src="docs/screens/rc10/rc10-local-profile-1536.png" alt="Перенос локального профиля на компьютере"></td><td><img src="docs/screens/rc10/rc10-local-profile-390.png" alt="Перенос локального профиля на смартфоне"></td></tr></table>
-
-Настоящие скриншоты интерфейса RC10 из Chromium CI при ширине 1536 и 390 px. Записи и суммы демонстрационные, данные владельца не использованы.
 
 ## RC9 · HARDENING
 
@@ -142,7 +130,7 @@
 
 | Направление | Статус |
 | --- | --- |
-| **Последнее обновление** | [RC10 · Market Analytics](releases/1.0.0-rc.10.md) |
+| **Последнее доступное обновление** | [RC9 · Hardening](releases/1.0.0-rc.9.md) |
 | **Разработка** | Путь к стабильной версии 1.0.0 |
 | **Приложение** | Локальный терминал для Windows; серверный вариант для Linux |
 | **Распространение** | Приватные сборки владельца, без отдельных ключей активации |
@@ -150,7 +138,7 @@
 
 ## PROFESSIONAL · путь к 1.0
 
-**Release Candidate 10: `1.0.0-rc.10`** · [Подробнее о последнем обновлении](releases/1.0.0-rc.10.md). Приватная Windows-сборка запускается без отдельных ключей активации. Локальный профиль и накопленная история рынка остаются на устройстве владельца; реальные игровые действия не автоматизируются.
+**Release Candidate 9: `1.0.0-rc.9`** · [Подробнее о последнем доступном обновлении](releases/1.0.0-rc.9.md). Приватная Windows-сборка запускается без отдельных ключей активации. Локальный профиль и накопленная история рынка остаются на устройстве владельца. RC10 отозвана.
 
 <p align="center"><img src="docs/screens/professional/terminal.webp" width="100%" alt="PROFESSIONAL — торговый терминал и вход в новые аналитические разделы"></p>
 
@@ -341,9 +329,9 @@ flowchart LR
 
 ## История обновлений
 
-### 1.0.0-rc.10 — Market Analytics
+### 1.0.0-rc.10 — Market Analytics (отозвана)
 
-- Личный рейтинг, контроль покрытия, карта активности и перенос настроек локального профиля. 365 тестов CI, проверенные Windows-пакеты только для владельца. [Полные новости](releases/1.0.0-rc.10.md).
+- Экспериментальная аналитическая редакция отозвана владельцем, установщики удалены из Releases. [Архив описания](releases/1.0.0-rc.10.md).
 
 ### 1.0.0-rc.9 — Hardening
 
